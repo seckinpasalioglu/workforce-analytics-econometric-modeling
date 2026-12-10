@@ -4,7 +4,7 @@
 [🇬🇧 English Overview](#-english-overview) | [🇹🇷 Türkçe Kullanım Rehberi](#-türkçe-kullanım-rehberi)
 
 ## 🇬🇧 English Overview
-This cloud-based open-access repository hosts the advanced **econometric models**, **AI simulations**, **Excel templates**, and **live Python scripts (.py)** featured in the book *"From Data to Algorithms: Human Resources Engineering"*.
+This cloud-based open-access repository hosts the advanced **econometric models**, **AI simulations**, **Excel templates**, and **live Python scripts (.py)** featured in the book *"Data-Driven HR Analytics: Workforce Modeling and Econometric Strategies"*.
 * *How to Use:* Click on any .py file above or in the index table below to view the script, or click the green *<> Code* button at the top right and select *Download ZIP* to download all files.
 * *Note:* Full English translations of the case studies and code comments are continuously updated in this repository alongside the English edition of the book.
 
