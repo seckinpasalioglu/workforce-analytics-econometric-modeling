@@ -13,10 +13,9 @@ This cloud-based open-access repository hosts the advanced **econometric models*
 ## 🇹🇷 Türkçe Kullanım Rehberi
 
 ÖNEMLİ KULLANIM KILAVUZU (Lütfen Uygulamadan Önce Okuyunuz)
-Python kodlarının içine müdahale etmenize gerek yoktur. Modellerin hatasız çalışması için yalnızca Excel veri dosyanızı aşağıdaki 3 kurala göre hazırlamanız yeterlidir:
-1. Sütun Başlıklarını Eşitleyin: Excel dosyanızın 1. satırındaki sütun adlarını, seçtiğiniz Python kodunun en üstünde # Gerekli Excel Sütunları: satırında belirtilen isimlerle birebir aynı yazın (boşluk yerine alt tire _ kullanın, Türkçe karakterleri ve parantez içi birimleri silin; örn: Egitim_Suresi).
-2. Dosya Adını Sabitleyin: Hazırladığınız Excel dosyasını sirket_verisi.xlsx adıyla kaydedin.
-3. Yükleyin ve Çalıştırın: GitHub'dan kopyaladığınız kodu Google Colab (https://colab.research.google.com) ekranına yapıştırın, sol menüdeki klasör simgesinden sirket_verisi.xlsx dosyanızı yükleyin ve Oynat (▶️) tuşuna basın.
+Python kodlarının içine müdahale etmenize gerek yoktur. Modelleri:
+1. Hiç Excel yüklemeden doğrudan test etmek için iki farklı şekilde çalıştırabilirsiniz: Kodların içinde kitabımızdaki örnek veri setleri hazır tanımlıdır; doğrudan Oynat (▶️) tuşuna basarak kitaptaki sonuçları anında görebilirsiniz.
+2. Kendi şirket verinizi analiz etmek için: Excel dosyanızın adını ilgili vaka bölümünde belirtilen isimle (örneğin dplam_veri.xlsx, tedid_veri.xlsx) veya sirket_verisi.xlsx olarak kaydedip Google Colab sol menüsüne yüklemeniz yeterlidir.
 
 > *💡 Sık Karşılaşılan Hatalar ve Pratik Çözümler (İpuçları)*
 > * *Dosya Adı Uzantısı:* Bilgisayarınızda Excel uzantıları gizliyse, dosyayı kaydederken adını sirket_verisi.xlsx yerine sadece *sirket_verisi* olarak yazın (aksi halde sirket_verisi.xlsx.xlsx oluşur ve sistem dosyayı bulamaz).
