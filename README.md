@@ -30,15 +30,14 @@ Bu bulut tabanlı açık erişim kütüphanesi, **"Veri Odaklı İK Analitiği: 
 
 Aşağıdaki tablodan, arka plandaki büyük veri simülasyonunu koşturan Python kodlarını (.py) görüntüleyebilirsiniz:
 
-| Kitap Vaka No | Analitik Model ve Proje Konusu | 💻 Canlı Python Kodu (.py) |
+| Kitap Vaka No | Analitik Model ve Proje Konusu | Canlı Python Kodu (.py) |
 | :--- | :--- | :--- |
-| *Vaka 12.2.1* | DPLAM Parabolik Gözetim ve Verimlilik Optimizasyonu | [Kodu Görüntüle]
-(Vaka_12_2_1_DPLAM_Analizi.py) |
-| *Vaka 12.2.2* | TEDID Farkların Farkı Regresyonu ve Eğitim ROI Analizi | [Kodu Görüntüle](Vaka_12_2_2_TEDID_Egitim_ROI_Analizi.py) |
-| *Vaka 12.2.3* | Cox Proportional Hazards Model ve Ücret Adaletsizliği | [Kodu Görüntüle](Vaka_12_2_3_Cox_Hazards_Ucret_Adaletsizligi.py) |
-| *Vaka 12.3.1* | Küresel İş Gücü Duyarlılık ve Genişleme Endeksi (WMI) | [Kodu Görüntüle]
-(Vaka_12_3_1_WMI_Modellemesi.py) |
-| *Bölüm 12.4* | Metodolojik Özet ve 100 Şubelik Ana Kumanda Masası | [Kodu Görüntüle](Vaka_12_4_Metodoloji_Matrisi_Ana_Kumandasi.py) |
+| *Vaka 12.2.1* | DPLAM Parabolik Gözetim ve Verimlilik Optimizasyonu | [Kodu görüntüle](Vaka_12.2.1_DPLAM_Analizi.py) |
+| *Vaka 12.2.2* | TEDID Farkların Farkı Regresyonu ve Eğitim ROI Analizi | [Kodu görüntüle](Vaka_12.2.2_TEDID_Egitim_ROI_Analizi.py) |
+| *Vaka 12.2.3* | Cox Proportional Hazards Modeli ile Ücret Adaletsizliği | [Kodu görüntüle](Vaka_12.2.3_Cox_Hazards_Ucret_Adaletsizligi.py) |
+| *Vaka 12.3.1* | Küresel İş Gücü Duyarlılık ve Genişleme Endeksi (WMI) Modellemesi | [Kodu görüntüle](Vaka_12.3.1_WMI_Modellemesi.py) |
+| *Vaka 12.3.2* | İK-Laffer Eğrisi ve Toksik Gözetim Sınırının Belirlenmesi | [Kodu görüntüle](Vaka_12.3.2_IK_Laffer_Egrisi.py) |
+| *Bölüm 12.4* | Metodolojik Özet ve 100 Şubelik Ana Kumanda Masası | [Kodu görüntüle](Vaka_12.4_Metodoloji_Matrisi_Ana_Kumandasi.py) |
 
 ## 🛠️ Nasıl Kullanılır?
 1. Algoritmaların holding ölçeğindeki büyük veri simülasyon kodlarına erişmek için **Canlı Python Kodu** linklerine tıklayarak kaynak kodları kopyalayabilir ve Google Colab üzerinde tek tıkla koşturabilirsiniz.
