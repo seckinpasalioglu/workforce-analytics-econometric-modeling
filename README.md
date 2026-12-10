@@ -1,5 +1,5 @@
 # Workforce Analytics & Econometric Modeling
-### Human Resources Engineering: From Data to Algorithms (Python Scripts & Datasets)
+### Data-Driven HR Analytics: Workforce Modeling and Econometric Strategies (Python Scripts & Datasets)
 
 [🇬🇧 English Overview](#-english-overview) | [🇹🇷 Türkçe Kullanım Rehberi](#-türkçe-kullanım-rehberi)
 
@@ -24,7 +24,7 @@ Python kodlarının içine müdahale etmenize gerek yoktur. Modellerin hatasız 
 > * *Sadece Rakam Girin:* Veri hücrelerinin içine birim yazmayın (örneğin 30 saat yerine sadece 30 yazın).
 > * *Colab Geçici Depolama:* Google Colab sayfasını kapatıp tekrar açtığınızda sol menüye yüklediğiniz Excel dosyası güvenlik gereği silinir; her yeni oturumda dosyayı sol klasör menüsünden tekrar yüklemeniz gerekir.
 
-Bu bulut tabanlı açık erişim kütüphanesi, **"Veriden Algoritmalara İnsan Kaynakları Mühendisliği"** kitabımızda yer alan tüm ileri düzey ekonometrik modellerin, yapay zeka simülasyonlarının canlı şablonlarını ve büyük veri egzersiz setlerini barındırmaktadır.
+Bu bulut tabanlı açık erişim kütüphanesi, **"Veri Odaklı İK Analitiği: İş Gücü Modellemesi ve Ekonometrik Stratejiler"** kitabımızda yer alan tüm ileri düzey ekonometrik modellerin, yapay zeka simülasyonlarının canlı şablonlarını ve büyük veri egzersiz setlerini barındırmaktadır.
 
 ## 🗂️ Fonksiyonel Model ve Excel Egzersiz İndeksi
 
