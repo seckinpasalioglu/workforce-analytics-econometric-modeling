@@ -13,7 +13,8 @@ This cloud-based open-access repository hosts the advanced **econometric models*
 
 ### How to Run in Google Colab (Zero Installation)
 You do not need to modify the internal logic of the Python scripts:
-1. **Test Immediately with Built-In Data:** Copy any `.py` script from the [`English_Edition/`](./English_Edition) folder into a free [Google Colab](https://google.com) notebook notebook and press **Run (▶️)** to reproduce the exact benchmark results from the book.
+1. **Test Immediately with Built-In Data:** Copy any `.py` script from the [`English_Edition/`](./English_Edition) folder into a free [Google Colab](https://google.com) notebook and press **Run (▶️)** to reproduce the exact benchmark results from the book.
+
 2. **Analyze Your Own Company Data:** Save your Excel file as **`company_data.xlsx`** and upload it via the **folder icon** on the left sidebar of Google Colab before pressing **Run (▶️)**.
 
 > *💡 Practical Tips & Common Pitfalls*
