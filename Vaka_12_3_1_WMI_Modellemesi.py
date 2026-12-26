@@ -4,7 +4,7 @@ from sklearn.preprocessing import MinMaxScaler
 
 # Gerekli Excel Sütunları: Donem_Ay, Tufe_Enflasyon, Sektorel_Guven_Endeksi, Sirket_Ici_Memnuniyet
 veri = {
-    'Donem_Ay':,
+    'Donem_Ay': list(range(1, 6)),
     'Tufe_Enflasyon': [20.0, 35.0, 45.0, 55.0, 50.0],
     'Sektorel_Guven_Endeksi': [110.0, 95.0, 80.0, 72.0, 78.0],
     'Sirket_Ici_Memnuniyet': [85.0, 75.0, 60.0, 45.0, 55.0]
