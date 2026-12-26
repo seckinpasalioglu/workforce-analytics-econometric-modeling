@@ -4,7 +4,7 @@ import statsmodels.api as sm
 
 # Gerekli Excel Sütunları: Magaza_ID, Baski_Gozetim_Skoru, Net_Operasyonel_Kar
 veri = {
-    'Magaza_ID':,
+    'Magaza_ID': list(range(1, 6)),
     'Baski_Gozetim_Skoru': [20.0, 45.0, 65.0, 80.0, 95.0],
     'Net_Operasyonel_Kar': [104.0, 218.0, 300.0, 284.0, 222.0]
 }
